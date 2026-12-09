@@ -1,7 +1,5 @@
 # Habit Tracker User Story
 
----
-
 ## 1. Login / Registration Page
 
 ### Account Registration
@@ -14,7 +12,7 @@ _As a user, I want to register with my name, username, age, and country so that 
 **Priority:** High  
 **Story Points:** 3  
 **Notes:**  
-- Credentials are not persisted in browser/local cache after logout; default credentials are used for subsequent logins due to lab security constraints.
+- Credentials are not saved in browser/local cache after logout; default credentials are used for subsequent logins due to lab security constraints.
 
 ### Account Login
 **Title:**  
@@ -32,7 +30,7 @@ _As a user, I want to log in using my username and password so that I can access
 _As a user, I want to receive a message if I enter the wrong username or password so that I know my login attempt was unsuccessful._  
 **Acceptance Criteria:**  
 1. Invalid credentials prevent navigation to the Homepage.  
-2. A clear error message (e.g., SnackBar or inline text) is displayed explaining that the username or password is incorrect.  
+2. A clear error message is displayed explaining that the username or password is incorrect.  
 **Priority:** High  
 **Story Points:** 2  
 **Notes:**  
@@ -46,7 +44,7 @@ _As a user, I want to receive a message if I enter the wrong username or passwor
 **Title:**  
 _As a user, I want to see a personalized welcome message with my name on the homepage, so that I feel recognized and can confirm I am logged into the correct account._  
 **Acceptance Criteria:**  
-1. Homepage header or top section displays a greeting containing the logged-in user's name (e.g., "Welcome, [Name]!").  
+1. Homepage header or top section displays a greeting containing the logged-in user's name.  
 2. The displayed name dynamically updates if changed in the user profile.  
 **Priority:** High  
 **Story Points:** 1  
@@ -68,12 +66,12 @@ _As a user, I want to see my daily progress for each habit on the homepage, so t
 **Title:**  
 _As a user, I want to see a section for completed habits on the homepage, so that I can track what I have already achieved._  
 **Acceptance Criteria:**  
-1. Homepage includes a dedicated section or list showing habits marked as completed.  
+1. Homepage includes a dedicated section showing habits marked as completed.  
 2. Completed habits move automatically into this section when checked off.  
 **Priority:** Medium  
 **Story Points:** 3  
 **Notes:**  
-- Users should still be able to uncheck a habit if marked complete by mistake.
+- Users can uncheck a habit if marked complete by mistake.
 
 ---
 
@@ -84,11 +82,11 @@ _As a user, I want to see a section for completed habits on the homepage, so tha
 _As a user, I want to access a menu with options for configuring my habits, viewing reports, editing my profile, and signing out, so that I can easily navigate to different parts of the app._  
 **Acceptance Criteria:**  
 1. A navigation drawer or menu icon is accessible from the main screens.  
-2. Menu clearly displays links for Habits, Reports, Profile, Notifications, and Sign Out.  
+2. Menu displays links for Habits, Reports, Profile, Notifications, and Sign Out.  
 **Priority:** High  
 **Story Points:** 2  
 **Notes:**  
-- Use standard Flutter `Drawer` or `BottomNavigationBar` pattern.
+- Use standard Flutter `Drawer` or `BottomNavigationBar`.
 
 ### Navigate to Profile
 **Title:**  
@@ -115,7 +113,7 @@ _As a user, I want to access the habits page from the menu, so that I can config
 _As a user, I want to sign out of my account using an option in the menu, so that I can securely log out when I'm finished using the app._  
 **Acceptance Criteria:**  
 1. Tapping "Sign Out" terminates the current user session.  
-2. User is redirected back to the Login screen and cannot navigate back without logging in again.  
+2. User is redirected back to the Login screen.  
 **Priority:** High  
 **Story Points:** 2  
 **Notes:**  
@@ -133,7 +131,7 @@ _As a user, I want to view my saved name, username, age, and country on my profi
 **Priority:** Medium  
 **Story Points:** 2  
 **Notes:**  
-- Fields should be pre-filled with existing user data.
+- Fields are pre-filled with existing user data.
 
 ### Edit Personal Information
 **Title:**  
@@ -150,12 +148,12 @@ _As a user, I want to update my name, username, age, and country on my profile p
 **Title:**  
 _As a user, I want the changes I make to my profile to be saved, so that my updated details are stored and reflected throughout the app._  
 **Acceptance Criteria:**  
-1. Clicking a "Save" button persists the updated profile fields in app state / local storage.  
-2. A confirmation message (e.g., SnackBar) notifies the user that changes were saved.  
+1. Clicking a "Save" button persists the updated profile fields in local storage.  
+2. A confirmation message notifies the user that changes were saved.  
 **Priority:** Medium  
 **Story Points:** 3  
 **Notes:**  
-- Use `shared_preferences` or local state management to keep data consistent across screens.
+- Use local persistence to keep data consistent across screens.
 
 ### Update Name in Header
 **Title:**  
@@ -175,7 +173,7 @@ _As a user, I want my updated name to be displayed in the app's header after I c
 **Title:**  
 _As a user, I want to add new habits on the habits configuration page so that I can manage and update my habits as needed._  
 **Acceptance Criteria:**  
-1. Users can enter a habit title/description and save it to their habit list.  
+1. Users can enter a habit title and save it to their habit list.  
 2. Newly added habits appear immediately on both the Habits page and the Homepage.  
 **Priority:** High  
 **Story Points:** 3  
@@ -186,7 +184,7 @@ _As a user, I want to add new habits on the habits configuration page so that I 
 **Title:**  
 _As a user, I want to delete existing habits so that I can keep my habits up to date._  
 **Acceptance Criteria:**  
-1. Each habit item provides a delete action (e.g., trash icon or swipe-to-delete).  
+1. Each habit item provides a delete action.  
 2. Deleting a habit removes it from the list and updates progress tracking accordingly.  
 **Priority:** Medium  
 **Story Points:** 2  
@@ -197,12 +195,12 @@ _As a user, I want to delete existing habits so that I can keep my habits up to 
 **Title:**  
 _As a user, I want to assign a specific color to each habit to make it personal to me._  
 **Acceptance Criteria:**  
-1. Habit creation/editing includes a color picker or predefined color swatches.  
-2. The selected color is saved and displayed as an accent/badge on the habit card.  
+1. Habit creation includes a color picker or predefined color swatches.  
+2. The selected color is saved and displayed as an accent on the habit card.  
 **Priority:** Low  
 **Story Points:** 3  
 **Notes:**  
-- Provide a default color if the user does not select one.
+- Provide a default color if none is selected.
 
 ---
 
@@ -222,12 +220,12 @@ _As a user, I want to see a report of my weekly habit progress so that I can und
 **Title:**  
 _As a user, I want to see a chart of my completed habits for each day of the week so that I can quickly identify trends in my progress._  
 **Acceptance Criteria:**  
-1. A bar chart or visual graph displays the number/percentage of completed habits per day.  
+1. A bar chart or visual graph displays completed habits per day.  
 2. Chart updates dynamically when habits are marked complete or incomplete.  
 **Priority:** Medium  
 **Story Points:** 5  
 **Notes:**  
-- Can be implemented using a Flutter charting package (e.g., `fl_chart`) or custom progress bars.
+- Can be implemented using a Flutter charting package or custom progress bars.
 
 ### View All Habits
 **Title:**  
@@ -248,7 +246,7 @@ _As a user, I want to see both completed and incomplete habits in my report so t
 _As a user, I want to be able to enable or disable notifications for the app, so that I can choose whether or not to receive reminders for my habits._  
 **Acceptance Criteria:**  
 1. Notifications page features a master toggle switch to turn reminders on or off.  
-2. Toggling off disables scheduled reminders and hides/disables granular notification options.  
+2. Toggling off disables scheduled reminders.  
 **Priority:** Medium  
 **Story Points:** 2  
 **Notes:**  
@@ -258,7 +256,7 @@ _As a user, I want to be able to enable or disable notifications for the app, so
 **Title:**  
 _As a user, I want to select specific habits to receive notifications for, so that I only get reminders for the habits I am actively working on._  
 **Acceptance Criteria:**  
-1. Users see a list of their created habits with checkboxes/switches to opt in or out of reminders per habit.  
+1. Users see a list of their created habits with switches/checkboxes to opt in or out of reminders per habit.  
 **Priority:** Low  
 **Story Points:** 3  
 **Notes:**  
@@ -273,4 +271,4 @@ _As a user, I want to have the option to receive notifications three times a day
 **Priority:** Low  
 **Story Points:** 3  
 **Notes:**  
-- Use `flutter_local_notifications` or mock scheduled alerts depending on target platform requirements.
+- Use local notifications or simulated alerts depending on platform setup.
